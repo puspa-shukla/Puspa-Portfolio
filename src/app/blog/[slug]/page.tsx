@@ -4,7 +4,10 @@ import { notFound } from "next/navigation";
 import { getPublishedPosts } from "@/lib/blog";
 import { getPostContent } from "@/lib/content";
 import { pageMetadata } from "@/lib/metadata";
+import LaserPointer from "@/components/section/laser-pointer";
 import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
+import remarkNepalidateLink from "@/lib/remark-nepalidate-link";
 import readingTime from "reading-time";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -55,9 +58,13 @@ export default async function BlogPost({ params }: Props) {
         ))}
       </div>
 
-      <article className="prose dark:prose-invert prose-neutral mt-6 max-w-none">
-        <ReactMarkdown>{content}</ReactMarkdown>
-      </article>
+      <LaserPointer>
+        <article className="prose dark:prose-invert prose-neutral mt-6 max-w-none">
+          <ReactMarkdown remarkPlugins={[remarkGfm, remarkNepalidateLink]}>
+            {content}
+          </ReactMarkdown>
+        </article>
+      </LaserPointer>
     </main>
   );
 }
