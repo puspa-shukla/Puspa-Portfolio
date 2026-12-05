@@ -8,6 +8,7 @@ import {
   Home,
   Lightbulb,
   Mail,
+  Newspaper,
   Sparkles,
   Trophy,
   X,
@@ -20,7 +21,8 @@ const navigationItems = [
   { label: "Projects", icon: FolderKanban, href: "/projects", hint: "Projects I've built" },
   { label: "Achievements", icon: Trophy, href: "/achievements", hint: "Recognition and milestones" },
   { label: "Social Impact", icon: HeartHandshake, href: "/social-work", hint: "Community and volunteer work" },
-  { label: "U-GO AI", icon: Sparkles, href: "/blog", hint: "My AI learning and leadership story" },
+  { label: "Blog", icon: Newspaper, href: "/blog", hint: "NepaliDate.Today reviews and articles" },
+  { label: "U-GO AI", icon: Sparkles, href: "/ugo-ai", hint: "My AI learning and leadership story" },
   { label: "Insights", icon: Lightbulb, href: "/insights", hint: "Reflections on tech, AI, and leadership" },
   { label: "Contact", icon: Mail, href: "/contact", hint: "Get in touch" },
 ];

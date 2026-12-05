@@ -17,8 +17,9 @@ const FOOTER_GROUPS = [
   {
     heading: "Stories",
     links: [
+      { label: "Blog", href: "/blog" },
       { label: "Social Impact", href: "/social-work" },
-      { label: "U-GO AI Story", href: "/blog" },
+      { label: "U-GO AI Story", href: "/ugo-ai" },
       { label: "Insights", href: "/insights" },
       { label: "Resume", href: "/resume" },
     ],

@@ -157,7 +157,7 @@ export default async function OpenGraphImage() {
               fontSize: 16,
             }}
           >
-            puspashukla.com.np/blog
+            puspashukla.com.np/ugo-ai
           </div>
         </div>
       </div>

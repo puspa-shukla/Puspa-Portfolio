@@ -11,6 +11,7 @@ const HEADER_LINKS = [
   { label: "Projects", href: "/projects" },
   { label: "Achievements", href: "/achievements" },
   { label: "Social Impact", href: "/social-work" },
+  { label: "Blog", href: "/blog" },
 ];
 
 // Fixed bar on every page. The blur sits on a child layer: a backdrop-filter
